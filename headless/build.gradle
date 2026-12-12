@@ -1,0 +1,19 @@
+plugins {
+    id 'java-library'
+    id 'application'
+}
+
+dependencies {
+    api 'io.github.archan0621:voxelite:0.1.0'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+
+application {
+    mainClass = 'starter.HeadlessDemo'
+}
+
+test {
+    useJUnitPlatform()
+}
